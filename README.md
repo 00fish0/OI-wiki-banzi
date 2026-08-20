@@ -1,6 +1,6 @@
-# OI-Wiki-export
+# OI-Wiki-banzi
 
-将 OI-Wiki 导出为印刷质量的 pdf 的工具。
+基于OI-Wiki-export，将 OI-Wiki 导出为印刷质量的 pdf 的工具。只保留少量必要算法和数据结构。
 
 ## 下载
 
